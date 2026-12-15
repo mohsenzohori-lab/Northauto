@@ -36,6 +36,39 @@ nav.main a:not(.callbtn){background:#232b34;border:1px solid #5c6874;color:#fff;
 nav.main a[href$="#inventory"]{background:#b3202c;border-color:transparent;color:#fff}
 @media(max-width:640px){nav.main{width:100%;justify-content:center;gap:8px}nav.main a:not(.callbtn){padding:10px 16px}nav.main .callbtn{flex:0 0 100%;text-align:center;margin-top:6px}}
 
+/* Bright hover menu effect (approved 2026-12-15).
+   Main/approved-direction option: HOVER / on-the-button.
+   Normal menu stays exactly as live. Only the button under the mouse
+   (or tapped / keyboard-focused) lights up BRIGHT.
+   No size, padding, text, logo, medal or position change:
+   bright edge is border-color + box-shadow rings, so layout does not move.
+   Append AFTER the existing "Sample 1 dark menu buttons" CSS. */
+
+nav.main a{transition:background-color .15s ease,border-color .15s ease,box-shadow .15s ease,color .15s ease}
+
+/* Dark pills: bright steel-blue light */
+nav.main a:not(.callbtn):hover,
+nav.main a:not(.callbtn):focus-visible,
+nav.main a:not(.callbtn):active{
+  background:#5c7690;
+  border-color:#d2e8fa;
+  color:#fff;
+  box-shadow:0 0 0 1px #d2e8fa,0 0 14px rgba(140,195,245,.85),0 0 28px rgba(140,195,245,.45);
+}
+
+/* Red buttons (Inventory + Call): bright red light */
+nav.main a[href$="#inventory"]:hover,
+nav.main a[href$="#inventory"]:focus-visible,
+nav.main a[href$="#inventory"]:active,
+nav.main a.callbtn:hover,
+nav.main a.callbtn:focus-visible,
+nav.main a.callbtn:active{
+  background:#e82636;
+  border-color:#ff96a0;
+  color:#fff;
+  box-shadow:0 0 0 1px #ff96a0,0 0 14px rgba(255,70,85,.9),0 0 28px rgba(255,70,85,.5);
+}
+
 /* Flush OMVIC Licensed badge */
 .topbar{position:relative;padding:14px 210px 14px 130px;min-height:48px}
 .topbar .omvic-badge{position:absolute;right:14px;top:50%;transform:translateY(-50%);display:inline-flex;align-items:center;gap:7px;color:#fff;font-size:19px;font-weight:800;line-height:1;white-space:nowrap;background:transparent}
