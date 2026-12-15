@@ -33,7 +33,13 @@ article p{line-height:1.65;color:#2a333d}article li{line-height:1.6;margin-botto
 footer{background:var(--dark);color:#cfd6dd;padding:22px;text-align:center;margin-top:34px}.specs{list-style:none;padding:0;margin:14px 0}.specs li{padding:7px 0;border-bottom:1px solid var(--line)}
 .price{font-size:26px;font-weight:800;color:var(--accent)}.fax{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;margin-top:22px}
 .fax a{display:inline-block;background:var(--dark);color:#fff;padding:10px 18px;border-radius:8px;font-weight:800;margin-top:8px}
-.big{width:100%;border-radius:12px;margin:12px 0}</style>
+.big{width:100%;border-radius:12px;margin:12px 0}
+/* Sample 1 dark menu buttons */
+nav.main{gap:8px;justify-content:center;max-width:100%}
+nav.main a:not(.callbtn){background:#232b34;border:1px solid #5c6874;color:#fff;font-weight:700;padding:8px 14px;border-radius:999px;white-space:nowrap}
+nav.main a[href$="#inventory"]{background:#b3202c;border-color:transparent;color:#fff}
+@media(max-width:640px){nav.main{width:100%;justify-content:center;gap:8px}nav.main a:not(.callbtn){padding:10px 16px}nav.main .callbtn{flex:0 0 100%;text-align:center;margin-top:6px}}
+</style>
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="North Auto Sale">
@@ -47,7 +53,7 @@ footer{background:var(--dark);color:#cfd6dd;padding:22px;text-align:center;margi
 <meta name="twitter:image" content="https://www.northautosale.ca/images/hero.jpg">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Service", "name": "Vehicle Appraisal", "serviceType": "Vehicle appraisal", "url": "https://www.northautosale.ca/vehicle-appraisal.html", "description": "Vehicle appraisal in Etobicoke \u2014 written, signed appraisals for insurance, vehicle transfers, estates and more at North Auto Sale. Call 647-705-0346.", "provider": {"@type": "AutoDealer", "name": "North Auto Sale", "url": "https://www.northautosale.ca/", "telephone": "+1-647-705-0346", "address": {"@type": "PostalAddress", "streetAddress": "145 Belfield Rd, Unit 1", "addressLocality": "Etobicoke", "addressRegion": "ON", "postalCode": "M9W 1G8", "addressCountry": "CA"}}, "areaServed": ["Etobicoke", "Toronto", "Greater Toronto Area", "Ontario"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does a vehicle appraisal cost in Ontario?", "acceptedAnswer": {"@type": "Answer", "text": "The appraisal fee covers the in-person vehicle inspection, market-value research, and a written, signed appraisal document. Call North Auto Sale in Etobicoke at 647-705-0346 for current pricing."}}, {"@type": "Question", "name": "When do I need a vehicle appraisal in Ontario?", "acceptedAnswer": {"@type": "Answer", "text": "Common reasons include insurance claims and agreed-value policies, vehicle transfers and retail sales tax assessments on private purchases, family gift transfers, estate and divorce settlements, importing a vehicle, and charitable donation receipts."}}, {"@type": "Question", "name": "How long does a vehicle appraisal take?", "acceptedAnswer": {"@type": "Answer", "text": "Most appraisals take about 30 to 45 minutes at our Etobicoke location. In most cases you leave with your written appraisal the same visit."}}, {"@type": "Question", "name": "What should I bring to a vehicle appraisal?", "acceptedAnswer": {"@type": "Answer", "text": "Bring the vehicle, its ownership (registration), and your driver's licence. Service records, receipts for recent work, and any existing paperwork for your insurance company, lawyer, or ServiceOntario also help."}}]}]}</script>
 </head><body>
-<div class="topbar">145 Belfield Rd, Unit 1 · Etobicoke, ON · <a href="tel:+16477050346">647-705-0346</a> · Mon–Fri 10–7 · Sat 11–6 · Sun Closed</div>
+<div class="topbar">145 Belfield Rd, Unit 1 · Etobicoke, ON M9W 1G8 · <a href="tel:+16477050346">647-705-0346</a> · Mon–Fri 10–7 · Sat 11–6 · Sun Closed</div>
 <header class="site"><a class="brand" href="/"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACwAAAAAAQABAAA=" data-b64="images/logo.png" data-mime="image/png" alt="North Auto Sale logo"><span class="name">NORTH <span>AUTO SALE</span></span></a>
 <nav class="main"><a href="/">Home</a><a href="/#inventory">Inventory</a><a href="/blog/">Blog</a><a href="/financing.html">Financing</a><a href="/vehicle-appraisal.html">Vehicle Appraisal</a><a class="callbtn" href="tel:+16477050346">Call 647-705-0346</a></nav></header><style>
 .calc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin:18px 0}
