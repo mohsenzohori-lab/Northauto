@@ -219,7 +219,11 @@ calc();
 
 <div class="cta">This vehicle has been SOLD. Looking for one like it? Call us — we get similar vehicles in regularly.<br><a href="tel:+16477050346">Call 647-705-0346</a></div>
 </div>
-<footer>© 2026 North Auto Sale · 145 Belfield Rd, Unit 1, Etobicoke, ON M9W 1G8 · 647-705-0346</footer>
+<footer>© 2026 North Auto Sale · 145 Belfield Rd, Unit 1, Etobicoke, ON M9W 1G8 · 647-705-0346
+<div class="footer-trust">
+  <img class="ft-ucda" src="data:image/gif;base64,R0lGODlhAQABAAAAACwAAAAAAQABAAA=" data-b64="../images/ucda-logo.png" data-mime="image/png" alt="UCDA">
+</div>
+</footer>
 <script>
 function loadB64(el){
   fetch(el.getAttribute('data-b64')).then(function(r){return r.text()}).then(function(t){
@@ -233,6 +237,18 @@ if('IntersectionObserver' in window){
   b64els.forEach(function(el){io.observe(el);});
 }else{b64els.forEach(loadB64);}
 </script>
-<style>.nas-dir{position:fixed;right:16px;bottom:16px;z-index:9999;display:inline-flex;align-items:center;gap:7px;background:#b3202c;color:#fff;font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:15px;padding:12px 18px;border-radius:999px;text-decoration:none;box-shadow:0 4px 16px rgba(0,0,0,.35)}.nas-dir:hover{background:#8f1a24}</style>
+<style>.nas-dir{position:fixed;right:16px;bottom:16px;z-index:9999;display:inline-flex;align-items:center;gap:7px;background:#b3202c;color:#fff;font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:15px;padding:12px 18px;border-radius:999px;text-decoration:none;box-shadow:0 4px 16px rgba(0,0,0,.35)}.nas-dir:hover{background:#8f1a24}
+/* Footer UCDA logo */
+footer{position:relative}
+footer .footer-trust{position:absolute;left:24px;bottom:24px;text-align:left}
+footer .footer-trust img{border-radius:0;background:transparent;margin:0;display:block}
+footer .footer-trust .ft-ucda{height:34px;width:auto}
+@media(max-width:1240px){
+  footer .footer-trust{position:static;display:flex;justify-content:center;margin:18px auto 0}
+}
+@media(max-width:640px){
+  footer{padding-bottom:86px}
+}
+</style>
 <a class="nas-dir" href="https://www.google.com/maps/dir/?api=1&amp;destination=North+Auto+Sale+145+Belfield+Rd+Unit+1+Etobicoke+ON+M9W+1G8" target="_blank" rel="noopener">📍 Directions</a>
 </body></html>
